@@ -12,16 +12,16 @@
     "prepare": "husky install"
   },
   "devDependencies": {
-    "@commitlint/cli": "^20.3.1",
-    "@commitlint/config-conventional": "^20.3.1",
+    "@commitlint/cli": "^20.5.3",
+    "@commitlint/config-conventional": "^20.5.3",
     "@ddingdong/typescript-config": "workspace:*",
-    "@tailwindcss/oxide-darwin-arm64": "^4.2.2",
+    "@tailwindcss/oxide-darwin-arm64": "^4.3.5",
     "husky": "^9.1.7",
     "lint-staged": "^16.4.0",
-    "prettier": "^3.4.2",
-    "prettier-plugin-tailwindcss": "^0.6.9",
-    "turbo": "^2.5.4",
-    "typescript": "^5.7.2"
+    "prettier": "^3.10.1",
+    "prettier-plugin-tailwindcss": "^0.6.14",
+    "turbo": "^2.11.11",
+    "typescript": "^5.9.3"
   },
   "packageManager": "pnpm@9.15.4",
   "engines": {

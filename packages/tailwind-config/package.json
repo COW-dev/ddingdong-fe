@@ -8,6 +8,6 @@
     "./postcss": "./postcss.config.cjs"
   },
   "devDependencies": {
-    "tailwindcss": "^4.1.12"
+    "tailwindcss": "^4.3.5"
   }
 }

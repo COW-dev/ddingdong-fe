@@ -8,8 +8,8 @@
     "check-types": "tsc --noEmit"
   },
   "devDependencies": {
-    "@figma/plugin-typings": "^1.106.0",
-    "esbuild": "^0.24.0",
-    "typescript": "^5.7.2"
+    "@figma/plugin-typings": "^1.142.0",
+    "esbuild": "^0.24.2",
+    "typescript": "^5.9.3"
   }
 }

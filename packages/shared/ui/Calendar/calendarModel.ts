@@ -23,10 +23,7 @@ export type CalendarGridCell = Omit<ParsedCalendarDate, 'value'> & {
 };
 
 export type CalendarModelErrorCode =
-  | 'INVALID_DATE'
-  | 'INVALID_MONTH'
-  | 'MONTH_SHIFT_OUT_OF_RANGE'
-  | 'GRID_OUT_OF_RANGE';
+  'INVALID_DATE' | 'INVALID_MONTH' | 'MONTH_SHIFT_OUT_OF_RANGE' | 'GRID_OUT_OF_RANGE';
 
 export class CalendarModelError extends Error {
   readonly name = 'CalendarModelError';
