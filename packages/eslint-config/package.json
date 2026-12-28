@@ -12,9 +12,10 @@
     "@typescript-eslint/parser": "catalog:",
     "eslint": "catalog:",
     "eslint-config-prettier": "catalog:",
-    "eslint-import-resolver-typescript": "^4.4.4",
+    "eslint-import-resolver-typescript": "^4.4.6",
     "eslint-plugin-import": "catalog:",
     "eslint-plugin-prettier": "catalog:",
-    "eslint-plugin-react": "catalog:"
+    "eslint-plugin-react": "catalog:",
+    "typescript": "catalog:"
   }
 }
