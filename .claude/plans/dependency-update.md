@@ -24,7 +24,7 @@ pnpm update -r
 - ^ 범위 안에서만 올라감. **단, `pnpm update -r`은 `pnpm-workspace.yaml`의 catalog는 갱신하지 않음** → react, tailwindcss, @tailwindcss/postcss, react-query, zustand, @typescript-eslint/*, postcss, autoprefixer 등은 catalog 범위를 직접 수정한 뒤 `pnpm install`
 - `packages/eslint-config`에 `typescript: catalog:` 필요. 없으면 typescript-eslint 8.73이 peer를 TS 6.0.3으로 채워 `@typescript-eslint` 플러그인이 2개로 갈라지고 `next lint`가 conflict로 실패함
 - prettier 3.10 포맷 변경으로 `packages/shared/ui/Calendar/*` 2파일 lint 에러 → `eslint --fix`로 해결
-- 대상: react/react-dom 19.3, @tanstack/react-query 5.107, zustand 5.1, tailwindcss 4.3, turbo 2.11, typescript-eslint 8.72, dayjs, chart.js, hls.js, prettier 등
+- 대상: react/react-dom 19.3, @tanstack/react-query 5.107, zustand 5.1, tailwindcss 4.3, turbo 2.11, typescript-eslint 8.72, @radix-ui/react-switch 1.4, dayjs, chart.js, hls.js, prettier 등
 - 확인: tailwind 4.3 적용 후 화면 육안 확인, 루트 `@tailwindcss/oxide-darwin-arm64` 버전 일치
 
 ### 2단계: 서로 엮이지 않은 메이저를 하나씩 (패키지별 작은 PR)
@@ -38,7 +38,6 @@ pnpm update -r
 | `react-cookie` | 7 → 8 | 쿠키 처리 확인 |
 | `lottie-react` | 2 → 3 | 애니메이션 동작 확인 |
 | `@vercel/analytics` | 1 → 2 |  |
-| `@radix-ui/react-switch` | 1.2 → 1.4 | `@dds/shared` |
 | `ky` | 1 → 2 | **별도 PR**. `_api/` fetcher·`ApiError` 영향, 테스트 필수 |
 | `framer-motion` | 11 → 14 | `motion` 패키지로 이름 변경, import 경로 확인 |
 
