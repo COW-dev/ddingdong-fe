@@ -24,7 +24,7 @@
     "gen": "HYGEN_TMPLS=../_templates hygen"
   },
   "dependencies": {
-    "@radix-ui/react-switch": "^1.4.1",
+    "@radix-ui/react-switch": "^1.4.6",
     "class-variance-authority": "catalog:",
     "clsx": "catalog:",
     "framer-motion": "catalog:",
