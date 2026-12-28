@@ -31,12 +31,12 @@ pnpm update -r
 
 | 패키지 | 변경 | 비고 |
 | --- | --- | --- |
-| `@types/node` | 18 → 22 | `engines: node>=22`에 맞춤. 26은 보류 |
-| `@commitlint/*` | 20 → 21 | 커밋 hook 동작 확인 |
-| `lint-staged` | 16 → 17 | 커밋 hook 동작 확인 |
+| `@types/node` | 18 → 22 | ✅ #425. `engines: node>=22`에 맞춤. 26은 보류 |
+| `@commitlint/*` | 20 → 21 | ✅ #425 |
+| `lint-staged` | 16 → 17 | ✅ #425. 최소 Node 22.22.1 → 루트 `engines`도 상향 |
 | `tailwind-merge` | 2 → 3 | tailwind v4 대응. `cn()` 결과 확인 |
 | `react-cookie` | 7 → 8 | 쿠키 처리 확인 |
-| `lottie-react` | 2 → 3 | 애니메이션 동작 확인 |
+| `lottie-react` | 제거 | ✅ #425. 미사용 (`react-lottie-player`만 사용) |
 | `@vercel/analytics` | 1 → 2 |  |
 | `ky` | 1 → 2 | **별도 PR**. `_api/` fetcher·`ApiError` 영향, 테스트 필수 |
 | `framer-motion` | 11 → 14 | `motion` 패키지로 이름 변경, import 경로 확인 |
@@ -64,6 +64,7 @@ pnpm dlx @next/codemod@latest upgrade
 
 ### 5단계: 보류 / 별도 작업
 
+- **`CreateTermModal` 간헐적 테스트 실패 수정**: 4단계(Next 16) 이후 진행. 의존성 업데이트와 무관하게 가끔 실패하므로, 그 전까지 이 테스트만 실패하면 재실행해서 확인
 - **TypeScript 7**: 네이티브(Go) 버전. 생태계 호환성 확인 후 진행, 당분간 5.9 유지
 - **Storybook 8 → 10, chromatic**: `@dds/shared` 스토리북에만 영향, 별도 작업
 - **Renovate / Dependabot 도입**: 현재 설정 없음. 이번 업데이트 후 도입해 재누적 방지
