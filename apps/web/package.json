@@ -32,7 +32,6 @@
     "hls.js": "^1.7.5",
     "js-confetti": "^0.12.0",
     "ky": "^1.14.3",
-    "lottie-react": "^2.4.2",
     "next": "catalog:",
     "react": "catalog:",
     "react-cookie": "^7.2.2",

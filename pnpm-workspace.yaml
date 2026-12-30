@@ -20,7 +20,7 @@ catalog:
 
   # typescript
   'typescript': '^5.9.3'
-  '@types/node': '18.15.5'
+  '@types/node': '^22.20.8'
 
   # next
   'next': '^15.5.9'
